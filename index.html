@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Somu & Sumo | Our Little Universe</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ background:#071326;color:#e8edf8;
+ font-family:Georgia,serif;overflow-x:hidden;
+}
+:root{--silver:#c5d2e6;--blue:#0d2344}
+header{
+ position:sticky;top:0;z-index:5;
+ background:#071326eF;border-bottom:1px solid #526681;
+ padding:17px 10px;text-align:center;
+}
+header h2{color:#d5e3f7;letter-spacing:3px;font-size:19px}
+nav{display:flex;justify-content:center;flex-wrap:wrap;gap:15px;margin-top:12px}
+nav a{color:#c5d2e6;text-decoration:none;font-size:12px}
+section{padding:75px 20px;text-align:center}
+.hero{
+ min-height:85vh;display:flex;flex-direction:column;
+ justify-content:center;align-items:center;
+ background:radial-gradient(ellipse at center,#18345c,#071326 70%);
+ position:relative;overflow:hidden;
+}
+.hero h1{font-size:clamp(38px,10vw,68px);color:#e2eafa}
+.hero p{margin:17px 0;color:#b7c8e1;font-size:17px}
+.heart{font-size:48px;animation:pulse 1.5s infinite}
+@keyframes pulse{50%{transform:scale(1.2)}}
+button{
+ background:linear-gradient(120deg,#aabbd3,#e9edf6);
+ color:#10213b;border:0;border-radius:30px;
+ padding:13px 25px;font-weight:bold;cursor:pointer;
+ margin-top:20px;
+}
+h2.section-title{font-size:30px;color:#d6e4fa;margin-bottom:20px}
+.sub{color:#aabbd3;line-height:1.8;max-width:550px;margin:auto}
+.card{
+ max-width:650px;margin:25px auto;padding:27px;
+ background:#102443;border:1px solid #506783;
+ border-radius:18px;line-height:1.9;
+}
+.gallery{
+ display:grid;grid-template-columns:repeat(2,1fr);
+ gap:13px;max-width:650px;margin:25px auto;
+}
+.photo{
+ height:180px;border-radius:13px;
+ border:1px solid #7186a5;
+ background:linear-gradient(145deg,#243e62,#101d36);
+ display:flex;align-items:center;justify-content:center;
+ color:#c5d2e6;font-size:14px;padding:10px;
+}
+.photo img{width:100%;height:100%;object-fit:cover;border-radius:12px}
+.timeline{max-width:550px;margin:25px auto;text-align:left}
+.timeline div{
+ border-left:2px solid #aabbd3;
+ padding:8px 20px 25px;margin-left:10px;
+ line-height:1.8;
+}
+.letter{display:none;white-space:pre-line;text-align:left}
+.letter.show{display:block}
+footer{padding:30px;text-align:center;color:#9eafc9;border-top:1px solid #304765}
+.star{
+ position:absolute;color:#dce8ff;opacity:.7;
+ animation:twinkle 2s infinite alternate;
+ pointer-events:none;
+}
+@keyframes twinkle{to{opacity:.15;transform:scale(.5)}}
+#countdown{font-size:25px;color:#dce8ff;margin:25px 0}
+@media(max-width:450px){
+ .gallery{grid-template-columns:1fr 1fr}
+ .photo{height:145px}
+ section{padding:60px 16px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<h2>✦ SOMU & SUMO ✦</h2>
+<nav>
+<a href="#home">Home</a>
+<a href="#journey">Journey</a>
+<a href="#memories">Memories</a>
+<a href="#letter">Letter</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div class="heart">♡</div>
+<p>A LITTLE UNIVERSE MADE FOR YOU</p>
+<h1>Somu & Sumo</h1>
+<p>Two hearts. One beautiful story. ✨</p>
+<button onclick="document.getElementById('journey').scrollIntoView()">
+Explore Our Universe ♡
+</button>
+</section>
+
+<section id="journey">
+<h2 class="section-title">Our Little Journey 🌙</h2>
+<p class="sub">Some people make ordinary moments feel extraordinary. Here's to our beautiful memories and all the moments still waiting for us.</p>
+<div class="timeline">
+<div><b>♡ The Beginning</b><br>Where our beautiful story began.</div>
+<div><b>✨ Little Moments</b><br>Every conversation and every smile became a memory.</div>
+<div><b>🌙 Today</b><br>Still making memories, one day at a time.</div>
+<div><b>💫 The Future</b><br>More laughter, happiness and adventures ahead.</div>
+</div>
+</section>
+
+<section id="memories">
+<h2 class="section-title">Our Memories 📸</h2>
+<p class="sub">A little gallery of our favourite moments.</p>
+<div class="gallery">
+<div class="photo">Our Memory 01 ♡</div>
+<div class="photo">Our Memory 02 ♡</div>
+<div class="photo">Our Memory 03 ♡</div>
+<div class="photo">Our Memory 04 ♡</div>
+</div>
+<p class="sub">Replace these spaces with your favourite photos.</p>
+</section>
+
+<section id="letter">
+<h2 class="section-title">A Letter For Somu 💌</h2>
+<p class="sub">A little message from Sumo...</p>
+<button onclick="document.getElementById('myletter').classList.toggle('show')">
+Open Your Letter ♡
+</button>
+<div class="card letter" id="myletter">
+Dear Somu,
+
+You are a special part of my world.
+Thank you for all the little moments,
+the smiles, the conversations and the memories.
+
+I hope the coming year brings you
+happiness, success and countless reasons to smile.
+
+Here's to more beautiful memories together.
+
+With love,
+Sumo ♡
+</div>
+</section>
+
+<section id="newyear">
+<h2 class="section-title">A New Year, A New Chapter ✨</h2>
+<p class="sub">Here's to welcoming 2027 with beautiful hopes and memories.</p>
+<div id="countdown">Loading...</div>
+<p class="sub" id="wish">A beautiful year awaits us. ♡</p>
+</section>
+
+<section>
+<h2 class="section-title">One Last Surprise 💙</h2>
+<p class="sub">Somu, you make this little universe extra special.</p>
+<button onclick="surprise()">Tap For A Surprise ✨</button>
+<p id="surpriseText" style="margin-top:25px;color:#d9e7ff"></p>
+</section>
+
+<footer>
+Made with love by Sumo ♡<br><br>
+For Somu — Our Little Universe ✨
+</footer>
+
+<script>
+// Twinkling stars
+for(let i=0;i<45;i++){
+ const s=document.createElement('span');
+ s.className='star';
+ s.textContent='✦';
+ s.style.left=Math.random()*100+'%';
+ s.style.top=Math.random()*100+'%';
+ s.style.fontSize=(6+Math.random()*10)+'px';
+ s.style.animationDelay=Math.random()*2+'s';
+ document.querySelector('.hero').appendChild(s);
+}
+
+// New Year countdown
+function updateCountdown(){
+ const target=new Date(2027,0,1,0,0,0).getTime();
+ const now=Date.now();
+ const diff=target-now;
+ if(diff<=0){
+  document.getElementById('countdown').textContent='Happy New Year 2027! 🎉';
+  document.getElementById('wish').textContent='New beginnings and beautiful memories for Somu & Sumo! ♡';
+  return;
+ }
+ const days=Math.floor(diff/86400000);
+ const hours=Math.floor(diff/3600000)%24;
+ const mins=Math.floor(diff/60000)%60;
+ const secs=Math.floor(diff/1000)%60;
+ document.getElementById('countdown').textContent=
+ `${days}d ${hours}h ${mins}m ${secs}s`;
+}
+updateCountdown();
+setInterval(updateCountdown,1000);
+
+// Surprise
+function surprise(){
+ document.getElementById('surpriseText').innerHTML=
+ '♡ Somu, wishing you a lifetime of happiness, laughter and beautiful moments. — Sumo ♡';
+}
+</script>
+</body>
+</html>
